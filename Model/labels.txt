@@ -1,0 +1,6 @@
+PS D:\studysync> d:/studysync/.venv/Scripts/python.exe app.py                                                                                                   0 thank you
+1 yes
+2 hello
+3 ok
+4 please
+5 no
